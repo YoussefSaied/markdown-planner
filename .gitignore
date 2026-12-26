@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.log
+.env*
+!.env.example
+*.local
+.DS_Store
+*.tsbuildinfo
+__pycache__/
+*.pyc
+*.csv
+*.jsonl
+daily_planner.md
+archive.md
+.state/
+data/

@@ -1,0 +1,10 @@
+[Unit]
+Description=Automatically sync the daily planner
+
+[Timer]
+OnStartupSec=10s
+OnUnitInactiveSec=25s
+AccuracySec=2s
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,9 @@
+[Unit]
+Description=Sync after a planner edit
+
+[Path]
+PathChanged=%h/Planner/daily_planner.md
+Unit=planner-sync.service
+
+[Install]
+WantedBy=default.target

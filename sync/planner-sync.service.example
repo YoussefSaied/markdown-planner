@@ -1,0 +1,15 @@
+[Unit]
+Description=Sync a local Markdown planner with a private Git repository
+
+[Service]
+Type=oneshot
+UMask=0077
+ExecStart=/usr/bin/python3 %h/markdown-planner/sync/planner-sync.py \
+    --file %h/Planner/daily_planner.md \
+    --state %h/.local/state/markdown-planner \
+    --remote git@github.com:OWNER/PRIVATE-REPO.git \
+    --date-normalizer /usr/bin/node %h/markdown-planner/sync/normalize-planner.mjs \
+    --gym-file %h/Planner/gym.csv \
+    --visits-file %h/Planner/gym-visits.csv \
+    --counter-file %h/Planner/counter.csv \
+    --archive-file %h/Planner/archive.md
